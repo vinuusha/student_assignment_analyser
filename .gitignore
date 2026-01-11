@@ -1,0 +1,8 @@
+.env
+.venv/
+.idea/
+.cursor/
+node_modules/
+build/
+dist/
+__pycache__/
